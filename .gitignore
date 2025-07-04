@@ -1,2 +1,11 @@
+
+# Dependency directories
 node_modules
-css
+
+# Build files (if using SASS/LESS)
+.sass-cache
+*.css.map
+
+# Environment files
+.env
+.DS_Store
